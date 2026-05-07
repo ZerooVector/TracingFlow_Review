@@ -1,0 +1,16 @@
+name: tracingflow
+channels:
+  - pytorch
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - numpy
+  - pandas
+  - matplotlib
+  - scikit-learn
+  - pytorch
+  - cpuonly
+  - pot
+  - umap-learn
+  - pip
